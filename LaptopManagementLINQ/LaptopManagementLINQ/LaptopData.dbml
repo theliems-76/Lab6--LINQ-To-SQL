@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="LaptopDB" Class="LaptopDataDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=LAPTOP-GDF3TH6O\SQLEXPRESS;Initial Catalog=LaptopDB;Integrated Security=True" SettingsObjectName="LaptopManagementLINQ.Properties.Settings" SettingsPropertyName="LaptopDBConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.Laptop" Member="Laptops">
+    <Type Name="Laptop">
+      <Column Name="LaptopID" Type="System.String" DbType="VarChar(20) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="LaptopName" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="LaptopType" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="ProductDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Processor" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="HDD" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="RAM" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="Price" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ImageName" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+</Database>

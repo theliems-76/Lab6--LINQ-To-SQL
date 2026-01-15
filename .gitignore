@@ -1,0 +1,8 @@
+# Bỏ qua thư mục build
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.dbml.layout
+packages/
